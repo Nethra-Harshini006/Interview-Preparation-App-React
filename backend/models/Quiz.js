@@ -1,0 +1,31 @@
+const mongoose = require('mongoose');
+
+const quizSchema = new mongoose.Schema({
+    userId: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'User',
+        required: true,
+    },
+    topicName: {
+        type: String,
+        required: true,
+    },
+    questions: [
+        {
+            question: String,
+            options: [String],
+            correctAnswer: String,
+            userAnswer: String,
+        },
+    ],
+    score: {
+        type: Number,
+        required: true,
+    },
+    date: {
+        type: Date,
+        default: Date.now,
+    },
+});
+
+module.exports = mongoose.model('Quiz', quizSchema);

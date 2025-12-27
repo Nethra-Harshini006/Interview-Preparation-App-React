@@ -1,0 +1,956 @@
+[
+    {
+        "topicName": "HR Interview",
+        "content": "<h3>HR Interview Preparation</h3><p>Mastering the HR round is crucial.</p><h4>Common Questions:</h4><ul><li><strong>Tell me about yourself:</strong> Keep it professional.</li><li><strong>Strengths & Weaknesses:</strong> Be honest.</li></ul><div style='background: #f1f2f6; padding: 1rem; margin-top: 1rem;'><h4>📚 Study Resources</h4><ul><li><a href='https://hbr.org/2021/11/10-common-interview-questions-and-how-to-answer-them' target='_blank'>Harvard Business Review</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "What is the best way to answer 'Tell me about yourself'?",
+                "o": [
+                    "Talk about childhood",
+                    "Professional summary",
+                    "Ask back",
+                    "Silence"
+                ],
+                "a": "Professional summary"
+            },
+            {
+                "q": "STAR stands for?",
+                "o": [
+                    "Situation Task Action Result",
+                    "Star Trek",
+                    "Standard Test",
+                    "Simple Task"
+                ],
+                "a": "Situation Task Action Result"
+            },
+            {
+                "q": "Greatest weakness?",
+                "o": [
+                    "Public speaking (honest)",
+                    "I work too hard",
+                    "I'm lazy",
+                    "None"
+                ],
+                "a": "Public speaking (honest)"
+            },
+            {
+                "q": "Why this job?",
+                "o": [
+                    "Money",
+                    "Company values",
+                    "Random",
+                    "Don't know"
+                ],
+                "a": "Company values"
+            },
+            {
+                "q": "Handle conflict?",
+                "o": [
+                    "Fight",
+                    "Communicate",
+                    "Ignore",
+                    "Quit"
+                ],
+                "a": "Communicate"
+            },
+            {
+                "q": "5 year plan?",
+                "o": [
+                    "CEO",
+                    "Growth",
+                    "Retired",
+                    "Gone"
+                ],
+                "a": "Growth"
+            },
+            {
+                "q": "Salary expectation?",
+                "o": [
+                    "1 Million",
+                    "Market rate",
+                    "Zero",
+                    "Secret"
+                ],
+                "a": "Market rate"
+            },
+            {
+                "q": "Questions for us?",
+                "o": [
+                    "No",
+                    "Team culture?",
+                    "Leave early?",
+                    "Lunch time?"
+                ],
+                "a": "Team culture?"
+            },
+            {
+                "q": "Handling stress?",
+                "o": [
+                    "Panic",
+                    "Prioritize",
+                    "Sleep",
+                    "Eat"
+                ],
+                "a": "Prioritize"
+            },
+            {
+                "q": "Ideal work environment?",
+                "o": [
+                    "Collaborative",
+                    "Silent",
+                    "Dark",
+                    "Noisy"
+                ],
+                "a": "Collaborative"
+            }
+        ]
+    },
+    {
+        "topicName": "Technical Interview (React)",
+        "content": "<h3>React Core Concepts</h3><p>Focus on understanding how React works.</p><h4>Key Topics:</h4><ul><li><strong>Virtual DOM:</strong> Optimization.</li><li><strong>Hooks:</strong> useEffect, useMemo.</li></ul><div style='background: #e3f2fd; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://react.dev/' target='_blank'>React Docs</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "Hook for side effects?",
+                "o": [
+                    "useState",
+                    "useEffect",
+                    "useContext",
+                    "useRef"
+                ],
+                "a": "useEffect"
+            },
+            {
+                "q": "What is JSX?",
+                "o": [
+                    "JS XML",
+                    "Java Syntax",
+                    "JSON",
+                    "None"
+                ],
+                "a": "JS XML"
+            },
+            {
+                "q": "Pass data to child?",
+                "o": [
+                    "State",
+                    "Props",
+                    "Context",
+                    "Redux"
+                ],
+                "a": "Props"
+            },
+            {
+                "q": "Prevent default?",
+                "o": [
+                    "e.preventDefault()",
+                    "e.stop()",
+                    "return false",
+                    "Block"
+                ],
+                "a": "e.preventDefault()"
+            },
+            {
+                "q": "Virtual DOM is?",
+                "o": [
+                    "Real DOM",
+                    "Lightweight copy",
+                    "Browser API",
+                    "Database"
+                ],
+                "a": "Lightweight copy"
+            },
+            {
+                "q": "Mutable ref hook?",
+                "o": [
+                    "useRef",
+                    "useState",
+                    "memo",
+                    "id"
+                ],
+                "a": "useRef"
+            },
+            {
+                "q": "Optimize perf?",
+                "o": [
+                    "useMemo",
+                    "useEffect",
+                    "setState",
+                    "render"
+                ],
+                "a": "useMemo"
+            },
+            {
+                "q": "Global state?",
+                "o": [
+                    "Props",
+                    "Context/Redux",
+                    "Local",
+                    "Session"
+                ],
+                "a": "Context/Redux"
+            },
+            {
+                "q": "Hooks in class?",
+                "o": [
+                    "No",
+                    "Yes",
+                    "Maybe",
+                    "Sometimes"
+                ],
+                "a": "No"
+            },
+            {
+                "q": "useEffect 2nd arg?",
+                "o": [
+                    "Deps array",
+                    "Cleanup",
+                    "Callback",
+                    "Timer"
+                ],
+                "a": "Deps array"
+            }
+        ]
+    },
+    {
+        "topicName": "Behavioral Questions",
+        "content": "<h3>Behavioral Skills</h3><p>How you work with others.</p><ul><li><strong>Conflict:</strong> Empathy.</li><li><strong>Leadership:</strong> Ownership.</li></ul><div style='background: #f3e5f5; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://www.pramp.com/' target='_blank'>Pramp</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "Disagree with boss?",
+                "o": [
+                    "Yell",
+                    "Discuss privately",
+                    "Quit",
+                    "Gossip"
+                ],
+                "a": "Discuss privately"
+            },
+            {
+                "q": "Missed deadline?",
+                "o": [
+                    "Hide it",
+                    "Communicate early",
+                    "Blame others",
+                    "Ignore"
+                ],
+                "a": "Communicate early"
+            },
+            {
+                "q": "Team member slacking?",
+                "o": [
+                    "Do their work",
+                    "Talk to them",
+                    "Report immediately",
+                    "Ignore"
+                ],
+                "a": "Talk to them"
+            },
+            {
+                "q": "Constructive criticism?",
+                "o": [
+                    "Get angry",
+                    "Listen and improve",
+                    "Deny",
+                    "Cry"
+                ],
+                "a": "Listen and improve"
+            },
+            {
+                "q": "Describe leadership?",
+                "o": [
+                    "Giving orders",
+                    "Serving/Guiding",
+                    "Being loud",
+                    "Micro-managing"
+                ],
+                "a": "Serving/Guiding"
+            },
+            {
+                "q": "Failed project?",
+                "o": [
+                    "Blame team",
+                    "Analyze and learn",
+                    "Delete code",
+                    "Hide"
+                ],
+                "a": "Analyze and learn"
+            },
+            {
+                "q": "New tool learned?",
+                "o": [
+                    "Never",
+                    "Last week",
+                    "Years ago",
+                    "Don't want to"
+                ],
+                "a": "Last week"
+            },
+            {
+                "q": "Prioritizing tasks?",
+                "o": [
+                    "Randomly",
+                    "Urgency/Impact",
+                    "Easiest first",
+                    "Hardest first"
+                ],
+                "a": "Urgency/Impact"
+            },
+            {
+                "q": "Motivation?",
+                "o": [
+                    "Money only",
+                    "Impact/Growth",
+                    "Fear",
+                    "Boredom"
+                ],
+                "a": "Impact/Growth"
+            },
+            {
+                "q": "Adaptability?",
+                "o": [
+                    "Hate change",
+                    "Embrace change",
+                    "Ignore change",
+                    "Complaint"
+                ],
+                "a": "Embrace change"
+            }
+        ]
+    },
+    {
+        "topicName": "Advanced JavaScript",
+        "content": "<h3>JS Internals</h3><p>Scopes, Closures, Event Loop.</p><div style='background: #fcf4dd; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://javascript.info/' target='_blank'>JavaScript.info</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "Is JS single threaded?",
+                "o": [
+                    "Yes",
+                    "No",
+                    "Maybe",
+                    "Depends"
+                ],
+                "a": "Yes"
+            },
+            {
+                "q": "What is a closure?",
+                "o": [
+                    "Function + Lexical Scope",
+                    "Closing a tag",
+                    "Loop end",
+                    "Object"
+                ],
+                "a": "Function + Lexical Scope"
+            },
+            {
+                "q": "Result of 2 + '2'?",
+                "o": [
+                    "4",
+                    "22",
+                    "NaN",
+                    "Error"
+                ],
+                "a": "22"
+            },
+            {
+                "q": "What is 'this'?",
+                "o": [
+                    "Refers to object",
+                    "A keyword",
+                    "Global",
+                    "All of above"
+                ],
+                "a": "All of above"
+            },
+            {
+                "q": "Promise states?",
+                "o": [
+                    "Pending, Fulfilled, Rejected",
+                    "Start, Stop",
+                    "Run, Walk",
+                    "On, Off"
+                ],
+                "a": "Pending, Fulfilled, Rejected"
+            },
+            {
+                "q": "let vs var?",
+                "o": [
+                    "Block vs Function scope",
+                    "Same",
+                    "No difference",
+                    "Const"
+                ],
+                "a": "Block vs Function scope"
+            },
+            {
+                "q": "Purpose of bind()?",
+                "o": [
+                    "Set 'this'",
+                    "Link HTML",
+                    "Bind data",
+                    "None"
+                ],
+                "a": "Set 'this'"
+            },
+            {
+                "q": "What is event bubbling?",
+                "o": [
+                    "Event goes up DOM",
+                    "Event goes down",
+                    "Event fails",
+                    "Pop up"
+                ],
+                "a": "Event goes up DOM"
+            },
+            {
+                "q": "Result of typeof null?",
+                "o": [
+                    "object",
+                    "null",
+                    "undefined",
+                    "string"
+                ],
+                "a": "object"
+            },
+            {
+                "q": "What is IIFE?",
+                "o": [
+                    "Immediately Invoked Function",
+                    "If For Else",
+                    "Internal Interface",
+                    "Loop"
+                ],
+                "a": "Immediately Invoked Function"
+            }
+        ]
+    },
+    {
+        "topicName": "Node.js Backend",
+        "content": "<h3>Server-side JS</h3><p>Streams, Buffers, HTTP.</p><div style='background: #e8f5e9; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://nodejs.org/en/docs/' target='_blank'>Node.js Docs</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "True about Node?",
+                "o": [
+                    "Non-blocking I/O",
+                    "Blocking",
+                    "Multi-threaded",
+                    "Compiled"
+                ],
+                "a": "Non-blocking I/O"
+            },
+            {
+                "q": "Package manager?",
+                "o": [
+                    "npm",
+                    "pip",
+                    "maven",
+                    "gem"
+                ],
+                "a": "npm"
+            },
+            {
+                "q": "Framework for Node?",
+                "o": [
+                    "Express",
+                    "Django",
+                    "Spring",
+                    "Laravel"
+                ],
+                "a": "Express"
+            },
+            {
+                "q": "Global object?",
+                "o": [
+                    "global",
+                    "window",
+                    "document",
+                    "root"
+                ],
+                "a": "global"
+            },
+            {
+                "q": "Event Loop phase?",
+                "o": [
+                    "Timers, Poll, Check",
+                    "Start, End",
+                    "Read, Write",
+                    "Run"
+                ],
+                "a": "Timers, Poll, Check"
+            },
+            {
+                "q": "Read file async?",
+                "o": [
+                    "fs.readFile",
+                    "fs.read",
+                    "fs.readSync",
+                    "read()"
+                ],
+                "a": "fs.readFile"
+            },
+            {
+                "q": "What is middleware?",
+                "o": [
+                    "Req/Res handler",
+                    "Database",
+                    "Hardware",
+                    "Virus"
+                ],
+                "a": "Req/Res handler"
+            },
+            {
+                "q": "Environment variables?",
+                "o": [
+                    "process.env",
+                    "window.env",
+                    "global.env",
+                    "var.env"
+                ],
+                "a": "process.env"
+            },
+            {
+                "q": "Default port?",
+                "o": [
+                    "None (Developer sets)",
+                    "3000",
+                    "8080",
+                    "5000"
+                ],
+                "a": "None (Developer sets)"
+            },
+            {
+                "q": "What is package.json?",
+                "o": [
+                    "Manifest file",
+                    "Database",
+                    "Log file",
+                    "Script"
+                ],
+                "a": "Manifest file"
+            }
+        ]
+    },
+    {
+        "topicName": "Python Programming",
+        "content": "<h3>Python Basics</h3><p>Lists, Dictionaries, Decorators.</p><div style='background: #e1f5fe; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://docs.python.org/3/' target='_blank'>Python Docs</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "Mutable type?",
+                "o": [
+                    "List",
+                    "Tuple",
+                    "String",
+                    "Int"
+                ],
+                "a": "List"
+            },
+            {
+                "q": "Define function?",
+                "o": [
+                    "def",
+                    "function",
+                    "func",
+                    "lambda"
+                ],
+                "a": "def"
+            },
+            {
+                "q": "What is PIP?",
+                "o": [
+                    "Package Installer",
+                    "Python In Python",
+                    "Pipe",
+                    "None"
+                ],
+                "a": "Package Installer"
+            },
+            {
+                "q": "List comprehension?",
+                "o": [
+                    "[x for x in list]",
+                    "list.map",
+                    "for x in list",
+                    "do loop"
+                ],
+                "a": "[x for x in list]"
+            },
+            {
+                "q": "Comment char?",
+                "o": [
+                    "#",
+                    "//",
+                    "/*",
+                    "--"
+                ],
+                "a": "#"
+            },
+            {
+                "q": "Decorator symbol?",
+                "o": [
+                    "@",
+                    "#",
+                    "$",
+                    "%"
+                ],
+                "a": "@"
+            },
+            {
+                "q": "Data structure Key:Value?",
+                "o": [
+                    "Dictionary",
+                    "List",
+                    "Set",
+                    "Tuple"
+                ],
+                "a": "Dictionary"
+            },
+            {
+                "q": "Self parameter?",
+                "o": [
+                    "Instance ref",
+                    "Global",
+                    "Static",
+                    "Parent"
+                ],
+                "a": "Instance ref"
+            },
+            {
+                "q": "Library for data?",
+                "o": [
+                    "Pandas",
+                    "Express",
+                    "React",
+                    "Vue"
+                ],
+                "a": "Pandas"
+            },
+            {
+                "q": "Web framework?",
+                "o": [
+                    "Django",
+                    "Spring",
+                    "Laravel",
+                    "Angular"
+                ],
+                "a": "Django"
+            }
+        ]
+    },
+    {
+        "topicName": "SQL & Databases",
+        "content": "<h3>Database Management</h3><p>Queries, Joins, Normalization.</p><div style='background: #fff3e0; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://www.w3schools.com/sql/' target='_blank'>W3Schools SQL</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "Select all?",
+                "o": [
+                    "SELECT *",
+                    "SELECT ALL",
+                    "GET *",
+                    "FETCH"
+                ],
+                "a": "SELECT *"
+            },
+            {
+                "q": "Unique key?",
+                "o": [
+                    "Primary Key",
+                    "Foreign Key",
+                    "Index",
+                    "Null"
+                ],
+                "a": "Primary Key"
+            },
+            {
+                "q": "Remove table?",
+                "o": [
+                    "DROP",
+                    "DELETE",
+                    "REMOVE",
+                    "CLEAR"
+                ],
+                "a": "DROP"
+            },
+            {
+                "q": "Filter records?",
+                "o": [
+                    "WHERE",
+                    "WHEN",
+                    "IF",
+                    "LOOP"
+                ],
+                "a": "WHERE"
+            },
+            {
+                "q": "Combine tables?",
+                "o": [
+                    "JOIN",
+                    "MERGE",
+                    "ADD",
+                    "LINK"
+                ],
+                "a": "JOIN"
+            },
+            {
+                "q": "Sort data?",
+                "o": [
+                    "ORDER BY",
+                    "SORT BY",
+                    "GROUP BY",
+                    "ALIGN"
+                ],
+                "a": "ORDER BY"
+            },
+            {
+                "q": "Count rows?",
+                "o": [
+                    "COUNT()",
+                    "SUM()",
+                    "TOTAL()",
+                    "NUM()"
+                ],
+                "a": "COUNT()"
+            },
+            {
+                "q": "Insert data?",
+                "o": [
+                    "INSERT INTO",
+                    "ADD",
+                    "PUT",
+                    "PUSH"
+                ],
+                "a": "INSERT INTO"
+            },
+            {
+                "q": "Update data?",
+                "o": [
+                    "UPDATE",
+                    "CHANGE",
+                    "MODIFY",
+                    "SAVE"
+                ],
+                "a": "UPDATE"
+            },
+            {
+                "q": "ACID stands for?",
+                "o": [
+                    "Atomicity, Consistency, Isolation, Durability",
+                    "Acidic",
+                    "Algorithm",
+                    "None"
+                ],
+                "a": "Atomicity, Consistency, Isolation, Durability"
+            }
+        ]
+    },
+    {
+        "topicName": "Data Structures & Algorithms",
+        "content": "<h3>DSA Essentials</h3><p>Arrays, Trees, Graphs.</p><div style='background: #e1bee7; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://leetcode.com/' target='_blank'>LeetCode</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "Time complexity of Binary Search?",
+                "o": [
+                    "O(log n)",
+                    "O(n)",
+                    "O(1)",
+                    "O(n^2)"
+                ],
+                "a": "O(log n)"
+            },
+            {
+                "q": "LIFO data structure?",
+                "o": [
+                    "Stack",
+                    "Queue",
+                    "Tree",
+                    "Graph"
+                ],
+                "a": "Stack"
+            },
+            {
+                "q": "FIFO data structure?",
+                "o": [
+                    "Queue",
+                    "Stack",
+                    "Heap",
+                    "Hash"
+                ],
+                "a": "Queue"
+            },
+            {
+                "q": "Access array element?",
+                "o": [
+                    "O(1)",
+                    "O(n)",
+                    "O(log n)",
+                    "O(n!)"
+                ],
+                "a": "O(1)"
+            },
+            {
+                "q": "What is a Linked List?",
+                "o": [
+                    "Nodes with pointers",
+                    "Array",
+                    "Tree",
+                    "Database"
+                ],
+                "a": "Nodes with pointers"
+            },
+            {
+                "q": "Shortest path algo?",
+                "o": [
+                    "Dijkstra",
+                    "DFS",
+                    "Sorting",
+                    "Hashing"
+                ],
+                "a": "Dijkstra"
+            },
+            {
+                "q": "Worst case Bubble Sort?",
+                "o": [
+                    "O(n^2)",
+                    "O(n)",
+                    "O(log n)",
+                    "O(1)"
+                ],
+                "a": "O(n^2)"
+            },
+            {
+                "q": "Hash Map look up?",
+                "o": [
+                    "O(1)",
+                    "O(n)",
+                    "O(log n)",
+                    "O(n*n)"
+                ],
+                "a": "O(1)"
+            },
+            {
+                "q": "What is Recursion?",
+                "o": [
+                    "Func calls itself",
+                    "Loop",
+                    "Error",
+                    "Magic"
+                ],
+                "a": "Func calls itself"
+            },
+            {
+                "q": "Tree traversal?",
+                "o": [
+                    "Inorder, Preorder, Postorder",
+                    "Up, Down",
+                    "Left, Right",
+                    "North, South"
+                ],
+                "a": "Inorder, Preorder, Postorder"
+            }
+        ]
+    },
+    {
+        "topicName": "System Design",
+        "content": "<h3>Scalable Systems</h3><p>Load Balancing, Caching, CAP.</p><div style='background: #cfd8dc; padding: 1rem; margin-top: 1rem;'><h4>📚 Resources</h4><ul><li><a href='https://github.com/donnemartin/system-design-primer' target='_blank'>System Design Primer</a></li></ul></div>",
+        "questions": [
+            {
+                "q": "CAP Theorem?",
+                "o": [
+                    "Consistency, Availability, Partition",
+                    "Computer App Program",
+                    "Control Alt Print",
+                    "None"
+                ],
+                "a": "Consistency, Availability, Partition"
+            },
+            {
+                "q": "Load Balancer purpose?",
+                "o": [
+                    "Distribute traffic",
+                    "Store data",
+                    "Run code",
+                    "Cooling"
+                ],
+                "a": "Distribute traffic"
+            },
+            {
+                "q": "Horizontal Scaling?",
+                "o": [
+                    "Adding more machines",
+                    "Adding CPU",
+                    "Deleting machines",
+                    "None"
+                ],
+                "a": "Adding more machines"
+            },
+            {
+                "q": "Vertical Scaling?",
+                "o": [
+                    "Better hardware",
+                    "More machines",
+                    "Less hardware",
+                    "Cloud"
+                ],
+                "a": "Better hardware"
+            },
+            {
+                "q": "What is Caching?",
+                "o": [
+                    "Temporary storage for speed",
+                    "Permanent storage",
+                    "Deleting",
+                    "Hacking"
+                ],
+                "a": "Temporary storage for speed"
+            },
+            {
+                "q": "CDN stands for?",
+                "o": [
+                    "Content Delivery Network",
+                    "Code Data Node",
+                    "Central Data Net",
+                    "None"
+                ],
+                "a": "Content Delivery Network"
+            },
+            {
+                "q": "Database Sharding?",
+                "o": [
+                    "Partitioning data",
+                    "Backing up",
+                    "Deleting",
+                    "Encrypting"
+                ],
+                "a": "Partitioning data"
+            },
+            {
+                "q": "What is a Microservice?",
+                "o": [
+                    "Small independent service",
+                    "Tiny computer",
+                    "Laptop",
+                    "Protocol"
+                ],
+                "a": "Small independent service"
+            },
+            {
+                "q": "Latency is?",
+                "o": [
+                    "Delay",
+                    "Speed",
+                    "Volume",
+                    "Width"
+                ],
+                "a": "Delay"
+            },
+            {
+                "q": "Reverse Proxy example?",
+                "o": [
+                    "Nginx",
+                    "React",
+                    "Mongo",
+                    "Node"
+                ],
+                "a": "Nginx"
+            }
+        ]
+    }
+]
